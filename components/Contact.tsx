@@ -21,7 +21,7 @@ const Contact: React.FC = () => {
     const formData = new FormData(form);
 
     try {
-      const response = await fetch("https://formspree.io/f/mwpjdpvv", {
+      const response = await fetch("https://formspree.io/f/xeeoovrr", {
         method: "POST",
         body: formData,
         headers: {
